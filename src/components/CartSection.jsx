@@ -1,6 +1,14 @@
 function CartSection({ cartItems, onRemove, onCheckout }) {
   const total = cartItems.reduce((sum, item) => sum + item.price, 0);
 
+  function isImageIcon(icon) {
+    return icon && (
+      icon.startsWith('/') ||
+      icon.startsWith('http') ||
+      icon.match(/\.(png|jpg|jpeg|svg|webp)$/i)
+    );
+  }
+
   if (cartItems.length === 0) {
     return (
       <div className="cart-wrapper">
@@ -31,7 +39,13 @@ function CartSection({ cartItems, onRemove, onCheckout }) {
           {cartItems.map((item) => (
             <div key={item.id} className="cart-row">
               <div className="cart-row-left">
-                <div className="cart-row-icon">{item.icon}</div>
+                <div className="cart-row-icon">
+                  {isImageIcon(item.icon) ? (
+                    <img src={item.icon} alt={item.name} className="cart-icon-img" />
+                  ) : (
+                    item.icon
+                  )}
+                </div>
                 <div className="cart-row-info">
                   <div className="cart-row-name">{item.name}</div>
                   <div className="cart-row-price">${item.price}</div>

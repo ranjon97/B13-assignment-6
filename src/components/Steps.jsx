@@ -5,10 +5,7 @@ function Steps() {
       title: 'Create Account',
       desc: 'Sign up for free in seconds. No credit card required to get started.',
       icon: (
-        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
-          <circle cx="12" cy="7" r="4"/>
-        </svg>
+        <img src="images/user.svg" alt="" />
       ),
     },
     {
@@ -16,9 +13,7 @@ function Steps() {
       title: 'Choose Products',
       desc: 'Browse our catalog and select the tools that fit your needs.',
       icon: (
-        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-          <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
-        </svg>
+        <img src="images/box.svg" alt="" />
       ),
     },
     {
@@ -26,9 +21,7 @@ function Steps() {
       title: 'Start Creating',
       desc: 'Download and start using your premium tools immediately.',
       icon: (
-        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-          <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
-        </svg>
+        <img src="images/rocket.svg" alt="" />
       ),
     },
   ];

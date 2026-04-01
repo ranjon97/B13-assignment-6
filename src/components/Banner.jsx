@@ -5,7 +5,15 @@ function Banner() {
         <div className="banner-inner">
           <div className="banner-content">
             <div className="banner-badge">
-              <span className="banner-badge-dot" />
+              <img
+              src="/images/circle.svg"
+              alt="circle"
+              className="circle -icon"
+              onError={(e) => {
+                e.target.src = '/images/circle.svg';
+                e.target.onerror = null;
+              }}
+            />
               <span>New: AI-Powered Tools Available</span>
             </div>
 
@@ -27,9 +35,15 @@ function Banner() {
                 Explore Products
               </button>
               <button className="btn-outline-dark">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M8 5v14l11-7z"/>
-                </svg>
+                <img
+                  src="/images/Play.svg"
+                  alt="circle"
+                  className="play -icon"
+                  onError={(e) => {
+                    e.target.src = '/images/Play.svg';
+                    e.target.onerror = null;
+                  }}
+                />
                 Watch Demo
               </button>
             </div>
@@ -38,11 +52,11 @@ function Banner() {
           {/* Banner image: put your photo as public/images/banner.jpg */}
           <div className="banner-image">
             <img
-              src="/images/banner.jpg"
+              src="/images/herobaner1.png"
               alt="Supercharge your digital workflow"
               className="banner-img"
               onError={(e) => {
-                e.target.src = '/images/banner-placeholder.svg';
+                e.target.src = '/images/herobaner1.png';
                 e.target.onerror = null;
               }}
             />

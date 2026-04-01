@@ -15,10 +15,24 @@ function ProductCard({ product, onAddToCart }) {
     return '/One-Time';
   }
 
+  const isImageIcon = product.icon && (
+    product.icon.startsWith('/') ||
+    product.icon.startsWith('http') ||
+    product.icon.match(/\.(png|jpg|jpeg|svg|webp)$/i)
+  );
+
   return (
     <div className="product-card">
       <div className="card-top">
-        <span className="card-icon">{product.icon}</span>
+        {isImageIcon ? (
+          <img
+            src={product.icon}
+            alt={product.name}
+            className="card-icon-img"
+          />
+        ) : (
+          <span className="card-icon">{product.icon}</span>
+        )}
         <span className={`card-tag ${product.tagType}`}>{product.tag}</span>
       </div>
 

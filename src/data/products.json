@@ -8,7 +8,7 @@
     "tag": "Best Seller",
     "tagType": "bestseller",
     "features": ["Unlimited AI generations", "50+ writing templates", "Grammar checker"],
-    "icon": "📝"
+    "icon": "/images/icon1.svg"
   },
   {
     "id": 2,
@@ -19,7 +19,7 @@
     "tag": "Popular",
     "tagType": "popular",
     "features": ["2000+ templates", "Monthly updates", "Commercial license"],
-    "icon": "🎨"
+    "icon": "/images/icon2.svg"
   },
   {
     "id": 3,
@@ -30,7 +30,7 @@
     "tag": "New",
     "tagType": "new",
     "features": ["10M+ assets", "Commercial use", "No attribution"],
-    "icon": "📸"
+    "icon": "/images/icon3.svg"
   },
   {
     "id": 4,
@@ -41,7 +41,7 @@
     "tag": "Popular",
     "tagType": "popular",
     "features": ["50+ automations", "API access", "Custom workflows"],
-    "icon": "⚙️"
+    "icon": "/images/icon4.svg"
   },
   {
     "id": 5,
@@ -52,7 +52,7 @@
     "tag": "New",
     "tagType": "new",
     "features": ["100+ templates", "ATS optimization", "Export to PDF"],
-    "icon": "📄"
+    "icon": "/images/icon5.svg"
   },
   {
     "id": 6,
@@ -63,7 +63,7 @@
     "tag": "Best Seller",
     "tagType": "bestseller",
     "features": ["5000+ assets", "Scheduler included", "Analytics dashboard"],
-    "icon": "📱"
+    "icon": "/images/icon6.svg"
   },
   {
     "id": 7,
@@ -74,7 +74,7 @@
     "tag": "Popular",
     "tagType": "popular",
     "features": ["Keyword difficulty score", "Backlink monitoring", "Rank tracking"],
-    "icon": "🔍"
+    "icon": "/images/icon1.svg"
   },
   {
     "id": 8,
@@ -85,6 +85,6 @@
     "tag": "New",
     "tagType": "new",
     "features": ["Auto-captioning", "4K export", "Stock footage library"],
-    "icon": "🎬"
+    "icon": "/images/icon3.svg"
   }
 ]
